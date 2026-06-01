@@ -18,6 +18,18 @@ AAC artwork.
 The executable opens the offline app in the default browser. No login or
 internet connection is required after download.
 
+## Download For Samsung And Android
+
+1. Open the latest release on the GitHub **Releases** page.
+2. Download `BrightVoice-AAC-Android-v1.0.0.apk`.
+3. Open the APK on the Samsung phone.
+4. If prompted, allow installation from the browser or file manager used to
+   open the APK.
+5. Tap **Install**, then open **BrightVoice AAC**.
+
+The Android app supports Android 7.0 and newer. It works offline and uses the
+phone's built-in text-to-speech engine.
+
 ## Features
 
 - Picture-based communication board with large touch-friendly cards
@@ -56,6 +68,7 @@ The app is intentionally lightweight:
 - `styles.css` contains the responsive design.
 - `app.js` contains vocabulary, speech, personalization, and practice behavior.
 - `BrightVoiceLauncher.cs` contains the Windows executable launcher source.
+- `android/` contains the Samsung and Android app source.
 
 To run from source, open `index.html` or double-click
 `Start-BrightVoice-AAC.cmd`.
