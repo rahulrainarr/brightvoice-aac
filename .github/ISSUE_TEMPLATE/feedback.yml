@@ -1,0 +1,34 @@
+name: Share feedback
+description: Share usability observations, vocabulary suggestions, or feature requests.
+title: "[Feedback]: "
+labels:
+  - feedback
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve BrightVoice AAC. Do not include a child's private or identifying information.
+  - type: dropdown
+    id: feedback-type
+    attributes:
+      label: Feedback type
+      options:
+        - Usability observation
+        - Vocabulary suggestion
+        - Feature request
+        - Accessibility suggestion
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What worked well or what should change?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Optional context
+      description: Describe the device, access method, or communication setting without sharing private information.
